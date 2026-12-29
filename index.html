@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beranda — Jelajah Lombok | Katalog Wisata Nusa Tenggara Barat</title>
+  <meta name="description" content="Jelajahi keindahan Pulau Lombok: Gunung Rinjani, pantai pasir putih Mandalika, Gili Trawangan, desa adat Sasak, kuliner khas, dan peta wisata interaktif." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+  <!-- Top Navigation Bar (Hanya Beranda, Kategori, Peta) -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand" aria-label="Beranda Jelajah Lombok">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m8 3 4 8 5-5 5 15H2L8 3z"/>
+          </svg>
+        </span>
+        <span>
+          Jelajah Lombok
+          <span class="brand-subtitle">Nusa Tenggara Barat</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="index.html" class="nav-link active" aria-current="page">Beranda</a>
+        <a href="kategori.html" class="nav-link">Kategori</a>
+        <a href="peta.html" class="nav-link">Peta</a>
+      </nav>
+
+      <div class="nav-actions">
+        <form class="nav-search js-nav-search-form" role="search" aria-label="Cari destinasi wisata Lombok">
+          <label class="sr-only" for="nav-search-input">Cari destinasi Lombok</label>
+          <input
+            type="search"
+            id="nav-search-input"
+            placeholder="Cari destinasi Lombok..."
+            autocomplete="off"
+          />
+          <button type="submit" class="nav-search-btn" aria-label="Cari">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav">
+      <form class="nav-search js-nav-search-form" role="search" aria-label="Cari destinasi wisata Lombok">
+        <label class="sr-only" for="mobile-search-input">Cari destinasi Lombok</label>
+        <input
+          type="search"
+          id="mobile-search-input"
+          placeholder="Cari destinasi Lombok..."
+          autocomplete="off"
+        />
+        <button type="submit" class="nav-search-btn" aria-label="Cari">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+        </button>
+      </form>
+      <nav class="mobile-nav-links" aria-label="Navigasi seluler">
+        <a href="index.html" class="nav-link active" aria-current="page">Beranda</a>
+        <a href="kategori.html" class="nav-link">Kategori</a>
+        <a href="peta.html" class="nav-link">Peta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <img
+        id="hero-bg-img"
+        class="hero-bg"
+        src="assets/images/hero-lombok.jpg"
+        alt="Panorama Pulau Lombok dan Gunung Rinjani dilihat dari perairan Gili Meno"
+      />
+      <div class="hero-overlay"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Jelajahi Keindahan <span class="accent">Lombok</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Temukan pesona pantai berpasir putih sejernih kristal, kemegahan puncak Gunung Rinjani,
+            gugusan Gili tropis, hingga kearifan tradisi Suku Sasak di jantung Nusa Tenggara Barat.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinasi Unggulan -->
+    <section class="section" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Kurasi Terbaik Nusantara</span>
+            <h2 id="featured-title" class="headline-lg">Destinasi Unggulan</h2>
+            <p class="section-desc body-lg">
+              Tiga ikon pariwisata paling dicari di Pulau Lombok dengan informasi lokasi, estimasi tiket masuk, dan panduan kunjungan lengkap.
+            </p>
+          </div>
+          <a href="kategori.html" class="btn btn-outline">
+            Lihat Semua Destinasi
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <div id="featured-grid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- Kategori Wisata -->
+    <section class="section category-section" aria-labelledby="category-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Eksplorasi Berdasarkan Minat</span>
+            <h2 id="category-title" class="headline-lg">Kategori Wisata</h2>
+            <p class="section-desc body-lg">
+              Pilih kategori favorit Anda untuk menemukan rekomendasi perjalanan yang paling sesuai di Pulau Lombok.
+            </p>
+          </div>
+        </div>
+
+        <div id="home-categories" class="category-cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Map Promo Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-banner-copy">
+            <h2>Rencanakan Rute Perjalanan Lebih Mudah dengan Peta Wisata</h2>
+            <p class="body-lg">
+              Lihat sebaran titik wisata dari Sembalun di timur, Gili Trawangan di utara, hingga Tanjung Aan di pesisir selatan Mandalika secara interaktif.
+            </p>
+          </div>
+          <div class="cta-banner-actions">
+            <a href="peta.html" class="btn btn-primary btn-lg">Buka Peta Interaktif</a>
+            <a href="kategori.html?kategori=Alam" class="btn btn-hero-secondary btn-lg">Eksplor Wisata Alam</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Official Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">
+            <span class="brand-mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m8 3 4 8 5-5 5 15H2L8 3z"/>
+              </svg>
+            </span>
+            <span>
+              Jelajah Lombok
+              <span class="brand-subtitle">Lombok Archipelago Discovery</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            Portal katalog pariwisata Pulau Lombok yang menyajikan panduan destinasi alam, warisan budaya Sasak, kuliner khas, wisata religi, dan desa wisata di Nusa Tenggara Barat.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigasi Utama</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="kategori.html">Katalog Kategori</a></li>
+            <li><a href="peta.html">Peta Wisata Interaktif</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Kategori Populer</h3>
+          <ul class="footer-links">
+            <li><a href="kategori.html?kategori=Alam">Wisata Alam</a></li>
+            <li><a href="kategori.html?kategori=Budaya">Wisata Budaya</a></li>
+            <li><a href="kategori.html?kategori=Kuliner">Wisata Kuliner</a></li>
+            <li><a href="kategori.html?kategori=Religi">Wisata Religi</a></li>
+            <li><a href="kategori.html?kategori=Desa%20Wisata">Desa Wisata</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Destinasi Favorit</h3>
+          <ul class="footer-links">
+            <li><a href="detail.html?id=rinjani">Gunung Rinjani &amp; Segara Anak</a></li>
+            <li><a href="detail.html?id=tanjung-aan">Pantai Tanjung Aan &amp; Merese</a></li>
+            <li><a href="detail.html?id=gili-trawangan">Gili Trawangan &amp; Gili Meno</a></li>
+            <li><a href="detail.html?id=desa-sade">Desa Adat Sade Rambitan</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Jelajah Lombok — Direktori Pariwisata Nusa Tenggara Barat.</span>
+        <span>Sistem Desain Lombok Archipelago Discovery</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
